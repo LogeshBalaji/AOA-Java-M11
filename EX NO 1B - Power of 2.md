@@ -25,8 +25,8 @@ If the result is 0, then n is a power of two; otherwise, it is not.
 ```
 /*
 Program to implement Reverse a String
-Developed by: BARATHRAJ K
-Register Number:  212224230033
+Developed by: LOGESH B
+Register Number:  212224110034
 */
 
 import java.util.Scanner;
